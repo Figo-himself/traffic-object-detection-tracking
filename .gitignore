@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+kaggle.json
+.env
+
+# Dataset and generated files
+Traffic_Project/
+datasets/
+Traffic_Results/
+runs/
+*.pt
+*.mp4
+*.avi
+
+# Notebook checkpoints
+.ipynb_checkpoints/
